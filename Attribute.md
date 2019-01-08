@@ -7,5 +7,5 @@
 #### Liste der Attribute
 |Attribut|Kann vorkommen auf|Mögliche Werte|Beschreibung|
 |---|---|---|---|
-|`neo.origin`|User|`"neo.client"` (Echter Benutzer), `"neo.server"` (Root-Account), `%PluginId%` (Virtueller Benutzer)|Gibt an, wie eine User Instanz entstaden ist.|
+|`neo.origin`|User|`"neo.client"` (Echter Benutzer)<br>`"neo.server"` (Root-Account)<br>`%PluginId%` (Virtueller Benutzer)|Gibt an, wie eine User Instanz entstaden ist.|
 
