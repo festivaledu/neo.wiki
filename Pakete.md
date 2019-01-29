@@ -11,36 +11,36 @@
 |8|Input|`S <- C`|
 |9|Message|`S -> C`|
 
-#### Debug: String
+- #### Debug: String
 
-#### RSA: Object
+- #### RSA: Object
 
-#### AES: Object
-- aesKey: String (base64)
-- aesIV: String (base64)
+- #### AES: Object
+  - aesKey: String (base64)
+  - aesIV: String (base64)
 
-#### Meta: null
+- #### Meta: null
 
-#### MetaResponse: Object
-- name: String
-- guestsAllowed: bool
-- registrationAllowed: bool
+- #### MetaResponse: Object
+  - name: String
+  - guestsAllowed: bool
+  - registrationAllowed: bool
 
-#### Register: Object
-- email: String
-- password: String (base64)
+- #### Register: Object
+  - email: String
+  - password: String (base64)
 
-#### MemberLogin: Object
-- email: String
-- password: String (base64)
+- #### MemberLogin: Object
+  - email: String
+  - password: String (base64)
 
-#### GuestLogin: Object
-- identity: Identity
+- #### GuestLogin: Object
+  - identity: Identity
 
-#### Input: String
+- #### Input: String
 
-#### Message
-- identity: Identity
-- message: String
-- messageType: String
-- timestamp: DateTime
+- #### Message
+  - identity: Identity
+  - message: String
+  - messageType: String
+  - timestamp: DateTime
