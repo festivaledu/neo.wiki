@@ -10,8 +10,9 @@
 |5|Register|`S <- C`|
 |6|MemberLogin|`S <- C`|
 |7|GuestLogin|`S <- C`|
-|8|Input|`S <- C`|
-|9|Message|`S -> C`|
+|8|LoginResponse|`S -> C`|
+|9|Input|`S <- C`|
+|10|Message|`S -> C`|
 
 - #### Debug: String
 
@@ -37,6 +38,10 @@
   - password: String (base64)
 
 - #### GuestLogin: Object
+  - identity: Identity
+
+- #### LoginResponse: Object
+  - status: Int
   - identity: Identity
 
 - #### Input: String
