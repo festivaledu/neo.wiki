@@ -37,8 +37,7 @@
   - email: String
   - password: String (base64)
 
-- #### GuestLogin: Object
-  - identity: Identity
+- #### GuestLogin: Identity
 
 - #### LoginResponse: Object
   - status: Int
