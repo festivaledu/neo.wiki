@@ -3,6 +3,7 @@
 |---|---|
 |`neo.channel.create`|Channel erstellen|
 |`neo.channel.delete`|Channel löschen|
+|`neo.channel.edit`|Channel bearbeiten|
 |`neo.channel.join.$`|Channel betreten|
 |`neo.channel.join.ignoreblacklist`|Channel trotz Blacklist betreten|
 |`neo.channel.join.ignorelimit`|Channel trotz Limit betreten|
