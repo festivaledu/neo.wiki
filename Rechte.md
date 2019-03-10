@@ -1,8 +1,16 @@
 #### Liste der Rechte
 |Rechte-Id|Beschreibung|
 |---|---|
-|`neo.channel.join.$`|Kann Channel betreten|
-|`neo.channel.join.ignoreblacklist`|Kann Channel trotz Blacklist betreten|
-|`neo.channel.join.ignorelimit`|Kann überfüllte Channel betreten|
-|`neo.channel.join.ignorepassword`|Kann Channel trotz Passwort betreten|
-|`neo.channel.join.ignorewhitelist`|Kann Channel trotz Whitelist betreten|
+|`neo.channel.create`|Channel erstellen|
+|`neo.channel.delete`|Channel löschen|
+|`neo.channel.join.$`|Channel betreten|
+|`neo.channel.join.ignoreblacklist`|Channel trotz Blacklist betreten|
+|`neo.channel.join.ignorelimit`|Channel trotz Limit betreten|
+|`neo.channel.join.ignorepassword`|Channel trotz Passwort betreten|
+|`neo.channel.join.ignorewhitelist`|Channel trotz Whitelist betreten|
+|`neo.global.read`|Nachrichten lesen|
+|`neo.global.write`|Nachrichten schreiben|
+|`neo.group.create`|Gruppe erstellen|
+|`neo.group.delete`|Gruppe löschen|
+|`neo.moderate.ban`|Benutzer bannen|
+|`neo.moderate.kick`|Benutzer kicken|
