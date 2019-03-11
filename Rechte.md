@@ -1,6 +1,7 @@
 #### Liste der Rechte
 |Rechte-Id|Beschreibung|
 |---|---|
+|`neo.account.edit`|Account bearbeiten|
 |`neo.channel.create`|Channel erstellen|
 |`neo.channel.delete`|Channel löschen|
 |`neo.channel.edit`|Channel bearbeiten|
@@ -13,5 +14,8 @@
 |`neo.global.write`|Nachrichten schreiben|
 |`neo.group.create`|Gruppe erstellen|
 |`neo.group.delete`|Gruppe löschen|
+|`neo.group.edit`|Gruppe bearbeiten|
 |`neo.moderate.ban`|Benutzer bannen|
 |`neo.moderate.kick`|Benutzer kicken|
+|`neo.punishments.delete`|Bestrafungen löschen|
+|`neo.server.edit`|Server bearbeiten|
